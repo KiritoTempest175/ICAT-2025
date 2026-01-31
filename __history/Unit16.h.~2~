@@ -1,0 +1,29 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit16H
+#define Unit16H
+//---------------------------------------------------------------------------
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+//---------------------------------------------------------------------------
+class TForm16 : public TForm
+{
+__published:	// IDE-managed Components
+	TStaticText *StaticText1;
+	TButton *backbutton;
+	TStaticText *StaticText2;
+	TButton *note;
+	TButton *study;
+	void __fastcall backbuttonClick(TObject *Sender);
+	void __fastcall studyClick(TObject *Sender);
+	void __fastcall noteClick(TObject *Sender);
+private:	// User declarations
+public:		// User declarations
+	__fastcall TForm16(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TForm16 *Form16;
+//---------------------------------------------------------------------------
+#endif

@@ -1,0 +1,33 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit3H
+#define Unit3H
+//---------------------------------------------------------------------------
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+//---------------------------------------------------------------------------
+class TForm3 : public TForm
+{
+__published:	// IDE-managed Components
+	TStaticText *StaticText1;
+	TButton *backbutton;
+	TButton *list;
+	TButton *alarm;
+	TButton *table;
+	TButton *tracker;
+	TButton *reminder;
+	TStaticText *StaticText2;
+	void __fastcall backbuttonClick(TObject *Sender);
+	void __fastcall reminderClick(TObject *Sender);
+	void __fastcall listClick(TObject *Sender);
+	void __fastcall alarmClick(TObject *Sender);
+private:	// User declarations
+public:		// User declarations
+	__fastcall TForm3(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TForm3 *Form3;
+//---------------------------------------------------------------------------
+#endif

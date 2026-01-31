@@ -1,0 +1,121 @@
+object Form28: TForm28
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  Position = poScreenCenter
+  TextHeight = 13
+  object edtFullName: TEdit
+    Left = 320
+    Top = 55
+    Width = 200
+    Height = 21
+    TabOrder = 0
+    Text = 'Full Name'
+  end
+  object edtEmail: TEdit
+    Left = 320
+    Top = 82
+    Width = 200
+    Height = 21
+    TabOrder = 1
+    Text = 'Email'
+  end
+  object edtPhone: TEdit
+    Left = 320
+    Top = 109
+    Width = 200
+    Height = 21
+    TabOrder = 2
+    Text = 'Phone'
+  end
+  object memoAddress: TMemo
+    Left = 320
+    Top = 136
+    Width = 200
+    Height = 60
+    Lines.Strings = (
+      'Address')
+    TabOrder = 3
+  end
+  object memoEducation: TMemo
+    Left = 320
+    Top = 202
+    Width = 200
+    Height = 60
+    Lines.Strings = (
+      'Education')
+    TabOrder = 4
+  end
+  object memoWork: TMemo
+    Left = 320
+    Top = 268
+    Width = 200
+    Height = 60
+    Lines.Strings = (
+      'Work Experience')
+    TabOrder = 5
+  end
+  object memoSkills: TMemo
+    Left = 320
+    Top = 334
+    Width = 200
+    Height = 60
+    Lines.Strings = (
+      'Skills')
+    TabOrder = 6
+  end
+  object memoProjects: TMemo
+    Left = 320
+    Top = 400
+    Width = 200
+    Height = 60
+    Lines.Strings = (
+      'Projects')
+    TabOrder = 7
+  end
+  object memoPreview: TMemo
+    Left = 744
+    Top = 45
+    Width = 380
+    Height = 480
+    Lines.Strings = (
+      'Preview will appear here.')
+    ReadOnly = True
+    ScrollBars = ssVertical
+    TabOrder = 8
+  end
+  object btnUpdateCV: TButton
+    Left = 274
+    Top = 466
+    Width = 120
+    Height = 25
+    Caption = 'Update Preview'
+    TabOrder = 9
+    OnClick = btnUpdateCVClick
+  end
+  object btnGenerateTXT: TButton
+    Left = 400
+    Top = 466
+    Width = 120
+    Height = 25
+    Caption = 'Generate TXT'
+    TabOrder = 10
+    OnClick = btnGenerateTXTClick
+  end
+  object SaveDialogCV: TSaveDialog
+    DefaultExt = 'txt'
+    Filter = 'Text files (*.txt)|*.TXT|All files (*.*)|*.*'
+    Options = [ofOverwritePrompt, ofHideReadOnly, ofEnableSizing]
+    Title = 'Save CV as Text File'
+    Left = 1104
+    Top = 616
+  end
+end

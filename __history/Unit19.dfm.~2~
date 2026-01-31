@@ -1,0 +1,206 @@
+object Form19: TForm19
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  ShowInTaskBar = True
+  TextHeight = 15
+  object StaticText1: TStaticText
+    Left = 80
+    Top = 91
+    Width = 1155
+    Height = 87
+    Caption = 'Personal Assistance'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 0
+  end
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 1
+    OnClick = backbuttonClick
+  end
+  object CheckBox1: TCheckBox
+    Left = 240
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'MON'
+    TabOrder = 2
+  end
+  object CheckBox2: TCheckBox
+    Left = 296
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'TUE'
+    TabOrder = 3
+  end
+  object CheckBox3: TCheckBox
+    Left = 344
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'WED'
+    TabOrder = 4
+  end
+  object CheckBox4: TCheckBox
+    Left = 392
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'THUS'
+    TabOrder = 5
+  end
+  object CheckBox5: TCheckBox
+    Left = 448
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'FRI'
+    TabOrder = 6
+  end
+  object CheckBox6: TCheckBox
+    Left = 488
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'SAT'
+    TabOrder = 7
+  end
+  object CheckBox7: TCheckBox
+    Left = 536
+    Top = 271
+    Width = 57
+    Height = 17
+    Caption = 'SUN'
+    TabOrder = 8
+  end
+  object TimePicker1: TTimePicker
+    Left = 192
+    Top = 402
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Segoe UI'
+    Font.Style = []
+    TabOrder = 9
+    Time = 45696.607161608790000000
+    TimeFormat = 'h:nn AMPM'
+  end
+  object set: TButton
+    Left = 192
+    Top = 487
+    Width = 150
+    Height = 25
+    Caption = 'SET'
+    TabOrder = 10
+    OnClick = setClick
+  end
+  object ring: TButton
+    Left = 192
+    Top = 580
+    Width = 150
+    Height = 25
+    Caption = 'RINGTONE'
+    TabOrder = 11
+    OnClick = ringClick
+  end
+  object DatePicker1: TDatePicker
+    Left = 192
+    Top = 342
+    Date = 45696.000000000000000000
+    DateFormat = 'm/d/yyyy'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Segoe UI'
+    Font.Style = []
+    TabOrder = 12
+  end
+  object stop: TButton
+    Left = 192
+    Top = 518
+    Width = 150
+    Height = 25
+    Caption = 'Stop'
+    TabOrder = 13
+    OnClick = stopClick
+  end
+  object ComboBox1: TComboBox
+    Left = 192
+    Top = 458
+    Width = 150
+    Height = 23
+    TabOrder = 14
+    Text = 'Snooze time'
+    Items.Strings = (
+      '0'
+      '1'
+      '5'
+      '10'
+      '15'
+      '20'
+      '25'
+      '30')
+  end
+  object clear: TButton
+    Left = 488
+    Top = 580
+    Width = 185
+    Height = 25
+    Caption = 'CLEAR'
+    TabOrder = 15
+    OnClick = clearClick
+  end
+  object Memo1: TMemo
+    Left = 488
+    Top = 342
+    Width = 185
+    Height = 232
+    ReadOnly = True
+    TabOrder = 16
+  end
+  object MediaPlayer1: TMediaPlayer
+    Left = 992
+    Top = 488
+    Width = 253
+    Height = 30
+    DoubleBuffered = True
+    Visible = False
+    ParentDoubleBuffered = False
+    TabOrder = 17
+  end
+  object snooze: TButton
+    Left = 192
+    Top = 549
+    Width = 150
+    Height = 25
+    Caption = 'SNOOZE'
+    TabOrder = 18
+    OnClick = snoozeClick
+  end
+  object Timer1: TTimer
+    OnTimer = Timer1Timer
+    Left = 1088
+    Top = 592
+  end
+end

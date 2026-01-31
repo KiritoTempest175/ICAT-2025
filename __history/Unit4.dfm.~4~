@@ -1,0 +1,130 @@
+object Form4: TForm4
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clWhite
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object Label1: TLabel
+    Left = 336
+    Top = 251
+    Width = 62
+    Height = 19
+    Caption = 'Message'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Times New Roman'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Label2: TLabel
+    Left = 336
+    Top = 443
+    Width = 33
+    Height = 19
+    Caption = 'Date'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Times New Roman'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Label3: TLabel
+    Left = 336
+    Top = 328
+    Width = 34
+    Height = 19
+    Caption = 'Time'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Times New Roman'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 0
+    OnClick = backbuttonClick
+  end
+  object date: TDateTimePicker
+    Left = 336
+    Top = 464
+    Width = 186
+    Height = 65
+    Date = 45688.000000000000000000
+    Time = 0.821550416665559200
+    TabOrder = 1
+  end
+  object time: TTimePicker
+    Left = 336
+    Top = 353
+    Width = 186
+    Height = 65
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Segoe UI'
+    Font.Style = []
+    TabOrder = 2
+    Time = 45688.822661689820000000
+    TimeFormat = 'h:nn AMPM'
+  end
+  object Button1: TButton
+    Left = 776
+    Top = 353
+    Width = 186
+    Height = 65
+    Caption = 'Set Reminder'
+    TabOrder = 3
+    OnClick = Button1Click
+  end
+  object edit: TEdit
+    Left = 336
+    Top = 276
+    Width = 273
+    Height = 30
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Times New Roman'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 4
+    Text = 'Edit1'
+  end
+  object StaticText1: TStaticText
+    Left = 336
+    Top = 88
+    Width = 582
+    Height = 87
+    Caption = 'Reminder'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 5
+  end
+  object timer: TTimer
+    OnTimer = timerTimer
+    Left = 1240
+    Top = 608
+  end
+end

@@ -1,0 +1,101 @@
+object Form7: TForm7
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clWhite
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 0
+    OnClick = backbuttonClick
+  end
+  object StaticText1: TStaticText
+    Left = 64
+    Top = 120
+    Width = 1154
+    Height = 87
+    Caption = 'Health and Wellness'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 1
+  end
+  object StaticText2: TStaticText
+    Left = 464
+    Top = 248
+    Width = 382
+    Height = 35
+    Caption = 'Please select the following options'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -27
+    Font.Name = 'Times New Roman'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 2
+  end
+  object fitness: TButton
+    Left = 504
+    Top = 440
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Fitness'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 3
+  end
+  object game: TButton
+    Left = 504
+    Top = 519
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Stress Relief Games'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 4
+    OnClick = gameClick
+  end
+  object health: TButton
+    Left = 504
+    Top = 360
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Health'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 5
+    OnClick = healthClick
+  end
+end

@@ -1,0 +1,62 @@
+#include <vcl.h>
+#pragma hdrstop
+
+#include "Unit22.h"
+#include "Unit23.h"
+#include "Unit24.h"
+#include "Unit25.h"
+#include "Unit26.h"
+#include "Unit27.h"
+
+
+
+
+
+
+//---------------------------------------------------------------------------
+#pragma package(smart_init)
+#pragma resource "*.dfm"
+TForm22 *Form22;
+//---------------------------------------------------------------------------
+__fastcall TForm22::TForm22(TComponent* Owner)
+	: TForm(Owner)
+{
+}
+//---------------------------------------------------------------------------
+void __fastcall TForm22::Push_UPClick(TObject *Sender)
+{
+		 Form23->Show();
+         this->Hide();
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TForm22::High_SteppingClick(TObject *Sender)
+{
+  Form24->Show();
+  this->Hide();
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TForm22::PLANKClick(TObject *Sender)
+{
+		 Form25->Show();
+		 this->Hide();
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TForm22::SQUATSClick(TObject *Sender)
+{
+  Form26->Show();
+  this ->Hide();
+
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TForm22::CHIN_UPSClick(TObject *Sender)
+{
+	 Form27-> Show();
+	 this->Hide();
+
+}
+//---------------------------------------------------------------------------
+

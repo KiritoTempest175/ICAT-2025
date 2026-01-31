@@ -1,0 +1,89 @@
+object Form5: TForm5
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clWhite
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 0
+    OnClick = backbuttonClick
+  end
+  object StaticText1: TStaticText
+    Left = 280
+    Top = 88
+    Width = 688
+    Height = 87
+    Caption = 'To - Do - List'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 1
+  end
+  object list: TCheckListBox
+    Left = 408
+    Top = 293
+    Width = 369
+    Height = 360
+    ItemHeight = 17
+    TabOrder = 2
+  end
+  object edit: TButtonedEdit
+    Left = 408
+    Top = 248
+    Width = 369
+    Height = 27
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -16
+    Font.Name = 'Times New Roman'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 3
+    Text = 'ButtonedEdit1'
+  end
+  object enter: TButton
+    Left = 783
+    Top = 248
+    Width = 58
+    Height = 27
+    Caption = 'Add'
+    TabOrder = 4
+    OnClick = enterClick
+  end
+  object clear: TButton
+    Left = 344
+    Top = 248
+    Width = 58
+    Height = 27
+    Caption = 'Clear'
+    TabOrder = 5
+    OnClick = clearClick
+  end
+  object del: TButton
+    Left = 552
+    Top = 659
+    Width = 75
+    Height = 25
+    Caption = 'Delete'
+    TabOrder = 6
+    OnClick = delClick
+  end
+end

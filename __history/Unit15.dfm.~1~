@@ -1,0 +1,106 @@
+object Form15: TForm15
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clWhite
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object water_by_user: TEdit
+    Left = 352
+    Top = 264
+    Width = 121
+    Height = 23
+    TabOrder = 0
+    Text = 'Water intake'
+    OnChange = water_by_userChange
+    OnClick = water_by_userClick
+  end
+  object SUBMIT: TButton
+    Left = 368
+    Top = 440
+    Width = 75
+    Height = 25
+    Caption = 'SUBMIT'
+    TabOrder = 1
+    OnClick = SUBMITClick
+  end
+  object BLOOD_PRESSURE: TEdit
+    Left = 352
+    Top = 311
+    Width = 121
+    Height = 25
+    TabOrder = 2
+    Text = 'Blood Pressure'
+    OnChange = BLOOD_PRESSUREChange
+    OnClick = BLOOD_PRESSUREClick
+  end
+  object SUGAR_LEVEL: TEdit
+    Left = 352
+    Top = 353
+    Width = 121
+    Height = 23
+    TabOrder = 3
+    Text = 'Sugar Level'
+    OnChange = SUGAR_LEVELChange
+    OnClick = SUGAR_LEVELClick
+  end
+  object STEPS_BY_USER: TEdit
+    Left = 352
+    Top = 400
+    Width = 121
+    Height = 23
+    TabOrder = 4
+    Text = 'Steps'
+    OnChange = STEPS_BY_USERChange
+    OnClick = STEPS_BY_USERClick
+  end
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 5
+    OnClick = backbuttonClick
+  end
+  object StaticText1: TStaticText
+    Left = 404
+    Top = 96
+    Width = 391
+    Height = 87
+    Caption = 'Health'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 6
+  end
+  object Memo1: TMemo
+    Left = 600
+    Top = 264
+    Width = 393
+    Height = 249
+    ReadOnly = True
+    TabOrder = 7
+  end
+  object Button1: TButton
+    Left = 760
+    Top = 519
+    Width = 81
+    Height = 25
+    Caption = 'CLEAR'
+    TabOrder = 8
+    OnClick = Button1Click
+  end
+end

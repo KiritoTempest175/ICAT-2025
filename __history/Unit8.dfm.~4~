@@ -1,0 +1,118 @@
+object Form8: TForm8
+  Left = 0
+  Top = 0
+  Caption = 'Form8'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clWhite
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 0
+    OnClick = backbuttonClick
+  end
+  object StaticText2: TStaticText
+    Left = 464
+    Top = 240
+    Width = 382
+    Height = 35
+    Caption = 'Please select the following options'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -27
+    Font.Name = 'Times New Roman'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 1
+  end
+  object StaticText1: TStaticText
+    Left = 72
+    Top = 131
+    Width = 1149
+    Height = 87
+    Caption = 'Stress Relief Games'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 2
+  end
+  object maze: TButton
+    Left = 512
+    Top = 392
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Maze Solver'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 3
+    OnClick = mazeClick
+  end
+  object rps: TButton
+    Left = 512
+    Top = 471
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Rock - Paper - Scissors'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 4
+    OnClick = rpsClick
+  end
+  object tc: TButton
+    Left = 512
+    Top = 544
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Tic - Tac - Toe'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 5
+    OnClick = tcClick
+  end
+  object memory: TButton
+    Left = 512
+    Top = 312
+    Width = 305
+    Height = 49
+    Cursor = crHandPoint
+    Caption = 'Memory Match'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Consolas'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 6
+    OnClick = memoryClick
+  end
+end

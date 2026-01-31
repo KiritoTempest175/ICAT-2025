@@ -1,0 +1,49 @@
+#include <vcl.h>
+#pragma hdrstop
+
+#include "Unit24.h"
+#include "Unit22.h"
+//---------------------------------------------------------------------------
+#pragma package(smart_init)
+#pragma resource "*.dfm"
+TForm24 *Form24;
+int Countdowntime = 10;
+
+//---------------------------------------------------------------------------
+__fastcall TForm24::TForm24(TComponent* Owner)
+	: TForm(Owner)
+{
+
+	Memo1->Lines->Text = "WELCOME TO THE FITNESS_TRACKER HIGH_STEPPING EXERCISE.THIS EXERCISE HELP US TO GET WARM UP,IMPROVING OUR CARDIOVASCULAR HEALTH,COORDINATION AND FLEXIBILITY. HIGH STEPPING STRETCHES AND ENGAGES THE HIP FLEXORS AND LOWER BODY MUSCLES.HIGH STEPPING ALSO HELP US WITH FAT LOSS BY INCREASING YOUR CALORIE BURN DURING THE EXERCISE.";
+	Timer1->Enabled=false;
+}
+
+
+
+//---------------------------------------------------------------------------
+
+
+void __fastcall TForm24::Button1Click(TObject *Sender)
+{
+	 Countdowntime=10;
+	 Label2->Caption= IntToStr(Countdowntime) + " seconds remaining";
+	 Timer1->Enabled=true;
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TForm24::Timer1Timer(TObject *Sender)
+{
+  if (Countdowntime) {     Countdowntime -- ;
+							Label2->Caption= IntToStr(Countdowntime) + " seconds remaining";
+  }
+  else {
+          Timer1->Enabled = false;
+		   Label2->Caption = "Time up";
+  }
+}
+//---------------------------------------------------------------------------
+void __fastcall TForm24::backClick(TObject *Sender)
+{
+	Form22->Show();
+	this->Hide();
+}

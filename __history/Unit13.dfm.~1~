@@ -1,0 +1,68 @@
+object Form13: TForm13
+  Left = 0
+  Top = 0
+  Caption = 'UniBot'
+  ClientHeight = 720
+  ClientWidth = 1280
+  Color = clWhite
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object Label1: TLabel
+    Left = 176
+    Top = 248
+    Width = 84
+    Height = 38
+    Caption = 'Label1'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -27
+    Font.Name = 'Comic Sans MS'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+  end
+  object backbutton: TButton
+    Left = 32
+    Top = 32
+    Width = 81
+    Height = 33
+    Cursor = crHandPoint
+    Caption = 'BACK'
+    TabOrder = 0
+    OnClick = backbuttonClick
+  end
+  object Button1: TButton
+    Left = 560
+    Top = 392
+    Width = 121
+    Height = 49
+    Caption = 'CLICK'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'MV Boli'
+    Font.Style = [fsBold, fsItalic]
+    ParentFont = False
+    TabOrder = 1
+    OnClick = Button1Click
+  end
+  object StaticText1: TStaticText
+    Left = 224
+    Top = 99
+    Width = 756
+    Height = 87
+    Caption = 'Button Game'
+    Color = clBlack
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -67
+    Font.Name = 'Wide Latin'
+    Font.Style = [fsItalic]
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 2
+  end
+end

@@ -1,0 +1,35 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit22H
+#define Unit22H
+//---------------------------------------------------------------------------
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+//---------------------------------------------------------------------------
+class TForm22 : public TForm
+{
+__published:	// IDE-managed Components
+
+    TButton *Push_UP;
+	TButton *High_Stepping;
+	TButton *PLANK;
+	TButton *SQUATS;
+	TButton *CHIN_UPS;
+	TLabel *Label1;
+	TButton *Button1;
+	void __fastcall Push_UPClick(TObject *Sender);
+	void __fastcall High_SteppingClick(TObject *Sender);
+	void __fastcall PLANKClick(TObject *Sender);
+	void __fastcall SQUATSClick(TObject *Sender);
+	void __fastcall CHIN_UPSClick(TObject *Sender);
+	void __fastcall Button1Click(TObject *Sender);
+private:	// User declarations
+public:		// User declarations
+	__fastcall TForm22(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TForm22 *Form22;
+//---------------------------------------------------------------------------
+#endif

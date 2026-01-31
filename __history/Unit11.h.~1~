@@ -1,0 +1,33 @@
+
+#ifndef Unit11H
+#define Unit11H
+
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+
+class TForm11 : public TForm
+{
+__published:
+    // Your existing components here...
+	TButton *backbutton;
+	TButton *rock;
+	TButton *paper;
+	TButton *scissors;
+	TMemo *Memo1;
+	TStaticText *StaticText1;
+	void __fastcall backClick(TObject *Sender);
+	void __fastcall rockClick(TObject *Sender);
+	void __fastcall paperClick(TObject *Sender);
+	void __fastcall scissorsClick(TObject *Sender);
+	void __fastcall resetClick(TObject *Sender);
+
+private:
+	void playGame(AnsiString playerChoice);  // Declare playGame function
+
+public:
+	__fastcall TForm11(TComponent* Owner);
+};
+
+#endif

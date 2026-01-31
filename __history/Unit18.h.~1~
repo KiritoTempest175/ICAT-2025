@@ -1,0 +1,46 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit18H
+#define Unit18H
+
+#include <System.Classes.hpp>
+#include <Vcl.Controls.hpp>
+#include <Vcl.StdCtrls.hpp>
+#include <Vcl.Forms.hpp>
+#include <SHDocVw.hpp>
+#include <Vcl.Dialogs.hpp>
+#include <Vcl.OleCtrls.hpp>
+
+class TForm18 : public TForm
+{
+__published:
+	TListBox *SubjectListBox;
+	TEdit *SubjectEdit;
+	TButton *Button1;
+	TListBox *NoteListBox;
+	TEdit *NoteEdit;
+	TButton *Button2;
+	TButton *Button3;
+	TButton *AddNoteButton;
+	TMemo *NoteMemo;
+	TOpenDialog *OpenPDFDialog;
+	TButton *UploadPDFButton;
+	TWebBrowser *PDFViewer;
+	TSaveDialog *SaveDataDialog;
+	TOpenDialog *LoadDataDialog;
+	TButton *SaveButton;
+	TButton *Button5;
+	void __fastcall AddSubjectButtonClick(TObject *Sender);
+	void __fastcall DeleteSubjectButtonClick(TObject *Sender);
+	void __fastcall AddNoteButtonClick(TObject *Sender);
+	void __fastcall DeleteNoteButtonClick(TObject *Sender);
+	void __fastcall PDFButtonClick(TObject *Sender);
+	void __fastcall SaveButtonClick(TObject *Sender);
+	void __fastcall LoadButtonClick(TObject *Sender);
+	void __fastcall backbuttonClick(TObject *Sender);
+private:
+public:
+	__fastcall TForm18(TComponent* Owner);
+};
+extern PACKAGE TForm18 *Form18;
+#endif

@@ -1,0 +1,62 @@
+#include <vcl.h>
+#pragma hdrstop
+#include <System.Classes.hpp>
+#include <fstream>
+
+#include "Unit28.h"
+//---------------------------------------------------------------------------
+#pragma package(smart_init)
+#pragma resource "*.dfm"
+TForm28 *Form28;
+//---------------------------------------------------------------------------
+__fastcall TForm28::TForm28(TComponent* Owner)
+	: TForm(Owner)
+{
+}
+// Update CV Preview
+void __fastcall TForm28::btnUpdateCVClick(TObject *Sender) {
+    lblPreviewName->Caption = edtFullName->Text;
+    lblPreviewEmail->Caption = edtEmail->Text;
+    lblPreviewPhone->Caption = edtPhone->Text;
+    lblPreviewAddress->Caption = memoAddress->Text;
+
+    lblPreviewEducation->Caption = "Education:\n" + memoEducation->Text;
+    lblPreviewWork->Caption = "Work Experience:\n" + memoWork->Text;
+    lblPreviewSkills->Caption = "Skills:\n" + memoSkills->Text;
+    lblPreviewProjects->Caption = "Projects:\n" + memoProjects->Text;
+}
+
+// Export CV to TXT File
+void __fastcall TForm28::btnGenerateTXTClick(TObject *Sender) {
+    if (SaveDialogCV->Execute()) {
+        try {
+            // Convert UnicodeString to AnsiString for proper text handling
+            AnsiString fileName = SaveDialogCV->FileName;
+
+            // Open file with explicit text mode
+            std::ofstream file(fileName.c_str(), std::ios::out);
+
+            if (file.is_open()) {
+                // Convert all Captions to AnsiString for proper text output
+                file << "==== CV DETAILS ====\n\n";
+                file << "Full Name: " << AnsiString(lblPreviewName->Caption).c_str() << "\n";
+                file << "Email: " << AnsiString(lblPreviewEmail->Caption).c_str() << "\n";
+                file << "Phone: " << AnsiString(lblPreviewPhone->Caption).c_str() << "\n";
+                file << "Address: " << AnsiString(lblPreviewAddress->Caption).c_str() << "\n\n";
+
+                file << "== Education ==\n" << AnsiString(lblPreviewEducation->Caption).c_str() << "\n\n";
+                file << "== Work Experience ==\n" << AnsiString(lblPreviewWork->Caption).c_str() << "\n\n";
+                file << "== Skills ==\n" << AnsiString(lblPreviewSkills->Caption).c_str() << "\n\n";
+                file << "== Projects ==\n" << AnsiString(lblPreviewProjects->Caption).c_str() << "\n";
+
+                file.close();
+                ShowMessage("CV saved successfully!");
+            } else {
+                ShowMessage("Error opening file for writing.");
+            }
+        }
+        catch (Exception &e) {
+            ShowMessage("Error saving file: " + e.Message);
+        }
+    }
+}
